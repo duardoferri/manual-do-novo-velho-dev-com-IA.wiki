@@ -27,6 +27,8 @@ Syntax highlighted code block
 [Link](https://github.com/duardoferri/DevChannel/blob/af3a0f479b65bbc30b7a28ab5dcd919f20faab0f/docs/index.md) arquivo and ![Image](src)
 ```
 
+[Link](https://github.com/duardoferri/DevChannel/blob/af3a0f479b65bbc30b7a28ab5dcd919f20faab0f/docs/index.md) arquivo
+
 For more details see [Basic writing and formatting syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
 ### Jekyll Themes
